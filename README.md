@@ -2,16 +2,18 @@
   <img src="assets/matrix-header.svg" alt="AbudiCyber — Cybersecurity and AI Engineering" width="100%">
 </p>
 
-<h1 align="center">AbudiCyber</h1>
-
-<p align="center">
-  <strong>Cybersecurity · AI Engineering · Software Development · OSINT</strong>
-</p>
-
-<p align="center">
-  Building practical software, exploring intelligent systems, and learning through engineering.
-</p>
-
+<table>
+  <tr>
+    <td width="220" align="center">
+      <img src="assets/profile-photo.jpeg" width="180" alt="AbudiCyber profile portrait">
+    </td>
+    <td>
+      <h1>AbudiCyber</h1>
+      <strong>Cybersecurity · AI Engineering · Software Development · OSINT</strong>
+      <p>Building practical software, exploring intelligent systems, and learning through engineering.</p>
+    </td>
+  </tr>
+</table>
 ---
 
 ## About
